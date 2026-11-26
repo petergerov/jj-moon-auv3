@@ -53,12 +53,26 @@ launch, then a one-time unlock (`com.gerov.jjmoon.unlock`).
 
 ## Factory presets
 
-Fifteen, in panel order: Default, Fallen Leaf, Fingerstyle, Piezo Soft,
-Stereo Porch, Close Mic, Moon Room, Strum, Curve Only, Nylon, Concert Hall,
-Spanish Soft, Flamenco, Rasgueado, Soleá. Nylon presets use the Nylon voice;
-Flamenco / Rasgueado / Soleá use the Flamenco voice.
+Twenty-eight presets in six groups. The preset window lists them by group,
+with one line on what each does.
 
-User presets: tap the preset window → **Save As…**; swipe left to rename or delete.
+| Group | Presets |
+|---|---|
+| Start | Default, Init, Curve Only |
+| Steel | Fallen Leaf, Fingerstyle, Strum, Close Mic, Stereo Porch, Moon Room, Small Body, Bright Pick, Percussive, 12-String Shimmer |
+| Nylon | Nylon, Concert Hall, Spanish Soft, Bossa, Nylon Pop |
+| Flamenco | Flamenco, Rasgueado, Soleá, Falseta, Tablao |
+| Mix | Behind the Vocal, Band Mix, Solo Guitar |
+| Stage | Piezo Soft, Stage DI |
+
+Steel, Nylon and Flamenco presets use that Shape voice; Mix and Stage use
+Steel. A new instance starts on Default. Factory presets leave **Input**
+where it is: it is set for the guitar and the interface, not for a sound.
+Host projects saved with 1.0 presets still recall the same ones.
+
+User presets: tap the preset window → **Save As…**. With a user preset
+loaded, **Save** writes back into it. Swipe left to rename or delete. When
+the red dot by the name is lit, tap it to go back to the loaded preset.
 
 ## Documentation
 
@@ -69,4 +83,5 @@ for Mix, Output and metering. Privacy policy: [docs/privacy.html](docs/privacy.h
 ## Releases
 
 **1.0.0** is live on the [App Store](https://apps.apple.com/app/id6813232689)
-(2026-09-22). **1.0.1** is the next update.
+(2026-09-22). **1.1.0** is the next update (1.0.1 was never uploaded; its
+fixes ship in 1.1.0).

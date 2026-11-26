@@ -30,3 +30,6 @@ darker (more air absorption). Mix is the wet level.
 - **Close Mic** — Double and Room almost out
 - **Moon Room** — Size and Room up, Curve moderate
 - **Fallen Leaf** — a little room air around a body-forward curve
+- **Solo Guitar** — Size and Room up for a guitar on its own
+- **Tablao** — a small, lively room, Double kept short
+- **Stage DI** — Space off; the PA and the venue add the room

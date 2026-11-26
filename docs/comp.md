@@ -31,6 +31,16 @@ about 4:1 at the top.
 The detector is stereo-linked (`max(|L|, |R|)`), so a loud left channel does
 not pull the image sideways.
 
+## What to reach for
+
+- **Percussive** — slow Attack (60 ms): slaps, taps and thumb hits get
+  through before the cell grabs the ring after them
+- **Falseta** — light Comp, slow Attack: single lines keep their dynamics
+- **Strum** / **Bright Pick** — firmer Comp, fast Attack to even out strums
+- **Rasgueado** — fastest Attack of the factory set
+- **Init** — Comp switched off, not just turned down: at 0 % it still holds
+  peaks above −2 dBFS
+
 ## Gain-reduction meter
 
 A bar under Comp's knobs, filling right to left. It is a damped mass on a

@@ -19,7 +19,9 @@ wander across the stereo field.
 
 Default sits around 35 % Width / 220 Hz Focus — enough image for a close mic
 without turning a mono DI into a chorus. **Stereo Porch** pushes Width hard;
-**Close Mic** and **Piezo Soft** keep it restrained.
+**Close Mic** and **Piezo Soft** keep it restrained. **12-String Shimmer** and
+**Behind the Vocal** widen above a higher Focus, so the body stays centred and
+the middle stays free; **Stage DI** switches Width off for a mono PA.
 
 ## What it is not
 

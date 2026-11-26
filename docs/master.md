@@ -27,6 +27,10 @@ GR meter correctly reports almost nothing.
 It sits **ahead of the dry split**, not inside the wet path, so Mix blends
 two signals that agree about how loud the input was.
 
+**Factory presets leave Input where it is.** It is set for the guitar and
+the interface, not for a sound, so moving between presets keeps your gain
+staging. User presets store and restore it with the rest of the knobs.
+
 ## Meters
 
 - **Input** — post-trim, so you set the trim by it.
@@ -34,3 +38,10 @@ two signals that agree about how loud the input was.
   make-up.
 - **Gain reduction** — lives in Comp, next to the knobs that cause it, not on
   this strip.
+
+## Timing
+
+jj-moon reports no latency to the host, and adds none to the guitar: Curve
+and Comp work without lookahead, and the delays in Width and Space only feed
+copies blended in beside the direct sound. Hosts with delay compensation
+(Logic for iPad, Cubasis) keep the track exactly in time.

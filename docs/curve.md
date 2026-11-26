@@ -52,10 +52,17 @@ Blind A/B vs Nylon: less chest, more attack, more mid projection.
 
 ## What to reach for
 
+- **Init** — every block at zero; turn Curve up from flat
+- **Small Body** — Steel, high Wood: more body for a parlor or travel guitar
+- **Bright Pick** — Steel, low Wood, high Presence for strummed parts
 - **Piezo Soft** — Steel, high Curve, high Wood, low Presence
 - **Nylon** / **Spanish Soft** — Nylon voice, warmer Wood
 - **Concert Hall** — Nylon with more Space
+- **Bossa** — Nylon, lower Curve, soft Presence, close
+- **Nylon Pop** — Nylon, low Wood, high Presence for a pop mix
 - **Flamenco** — Flamenco voice, mid Presence, tight Wood
 - **Rasgueado** — Flamenco, high Presence, fast Comp, dry Space
 - **Soleá** — Flamenco with more Space for solo lines
+- **Falseta** — Flamenco, gentle slow Comp for single lines
+- **Behind the Vocal** — low Presence, so the 2–3 kHz band is left to a singer
 - **Curve Only** — hear the shape alone with Comp / Width / Space off

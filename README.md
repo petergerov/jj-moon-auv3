@@ -82,6 +82,5 @@ for Mix, Output and metering. Privacy policy: [docs/privacy.html](docs/privacy.h
 
 ## Releases
 
-**1.0.0** is live on the [App Store](https://apps.apple.com/app/id6813232689)
-(2026-09-22). **1.1.0** is the next update (1.0.1 was never uploaded; its
-fixes ship in 1.1.0).
+**1.1.0** is live on the [App Store](https://apps.apple.com/app/id6813232689).
+**1.1.1** is the next update.
